@@ -1,4 +1,4 @@
-package com.omerfaruk.car_parking
+package com.fargame.parkingdom
 
 import io.flutter.embedding.android.FlutterActivity
 

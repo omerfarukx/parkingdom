@@ -4,7 +4,7 @@
 
 This Privacy Policy explains how **Parkingdom** ("the Game", "we", "us") handles
 information when you play. By playing Parkingdom you agree to this policy. The Game
-is published on Google Play under the package name `com.omerfaruk.car_parking`.
+is published on Google Play under the package name `com.fargame.parkingdom`.
 
 ## Short version
 Parkingdom is a single-player, offline game. We **do not collect, request, or

@@ -57,7 +57,7 @@ upload to Play Console.
 - ⬜ First review typically takes a few hours to a few days.
 
 ## 7. Technical notes (already correct in this repo)
-- ✅ Application ID: `com.omerfaruk.car_parking`
+- ✅ Application ID: `com.fargame.parkingdom`
 - ✅ App label: **Parkingdom**
 - ✅ Version: `1.0.0+1` (bump `version:` in `pubspec.yaml` for each update —
   the `+N` build number must increase every upload)
